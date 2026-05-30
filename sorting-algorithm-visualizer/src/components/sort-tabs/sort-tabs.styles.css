@@ -1,0 +1,38 @@
+.sorting-data-control-container {
+	background: var(--bg-panel);
+	padding: 0.9rem;
+	margin: 0.75rem 0;
+	border-radius: 16px;
+	border: 1px solid var(--line);
+	box-shadow: 0 8px 18px rgba(87, 73, 44, 0.07);
+}
+
+.sorting-data-control-container .MuiTab-textColorInherit.Mui-selected {
+	color: var(--brand-strong);
+	font-weight: 700;
+}
+
+.sorting-data-control-container .MuiTabs-indicator {
+	background-color: var(--brand);
+	height: 3px;
+}
+
+@media screen and (max-width: 760px) {
+	.sorting-data-control-container {
+		padding: 0.65rem;
+		border-radius: 12px;
+	}
+
+	.sorting-data-control-container .MuiTab-root {
+		min-width: 0 !important;
+		padding: 8px 10px !important;
+		font-size: 0.86rem !important;
+	}
+}
+
+@media screen and (max-width: 480px) {
+	.sorting-data-control-container .MuiTab-root {
+		font-size: 0.76rem !important;
+		padding: 8px 4px !important;
+	}
+}

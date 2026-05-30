@@ -1,0 +1,17 @@
+.top-slider {
+	width: 100%;
+	max-width: 620px;
+	padding: 0.25rem 0;
+}
+
+@media screen and (max-width: 600px) {
+	.top-slider {
+		max-width: 100%;
+	}
+}
+
+@media screen and (max-width: 500px) {
+	.top-slider {
+		padding: 0.2rem 0;
+	}
+}

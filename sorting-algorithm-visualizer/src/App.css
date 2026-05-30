@@ -1,0 +1,172 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Sora:wght@600;700&display=swap");
+
+:root {
+	--top-height: 70px;
+	--bg-main: #f3efe4;
+	--bg-panel: #fbf8f0;
+	--ink-main: #25201a;
+	--ink-soft: #695f53;
+	--brand: #ca6702;
+	--brand-strong: #b55300;
+	--accent: #0a9396;
+	--accent-soft: #94d2bd;
+	--line: #e9dfcb;
+	--shadow-soft: 0 20px 40px rgba(78, 67, 44, 0.15);
+	--shadow-panel: 0 12px 22px rgba(59, 50, 31, 0.08);
+}
+
+@media screen and (max-width: 700px) {
+	:root {
+		--top-height: 64px;
+	}
+}
+
+@media screen and (max-width: 420px) {
+	:root {
+		--top-height: 60px;
+	}
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+html,
+body,
+#root {
+	min-height: 100%;
+}
+
+html:focus-within {
+	scroll-behavior: smooth;
+}
+
+body {
+	min-height: 100vh;
+	font-family: "Outfit", "Segoe UI", sans-serif;
+	line-height: 1.5;
+	text-rendering: optimizeSpeed;
+	color: var(--ink-main);
+	background:
+		radial-gradient(circle at 20% 15%, rgba(148, 210, 189, 0.42), transparent 26%),
+		radial-gradient(circle at 82% 28%, rgba(202, 103, 2, 0.18), transparent 32%),
+		linear-gradient(160deg, #f7f3e8 0%, #f1e9d5 52%, #f8f4ea 100%);
+}
+
+a {
+	text-decoration: none;
+	color: inherit;
+}
+
+img,
+picture {
+	max-width: 100%;
+	display: block;
+}
+
+input,
+button,
+textarea,
+select {
+	font: inherit;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-family: "Sora", "Outfit", sans-serif;
+	letter-spacing: 0.01em;
+}
+
+.App {
+	min-height: 100vh;
+	position: relative;
+	overflow-x: hidden;
+}
+
+.App::after {
+	content: "";
+	position: fixed;
+	inset: 0.55rem;
+	pointer-events: none;
+	border: 1px solid rgba(202, 103, 2, 0.12);
+	border-radius: 22px;
+	box-shadow:
+		inset 0 0 0 1px rgba(255, 255, 255, 0.55),
+		0 24px 48px rgba(62, 52, 34, 0.06);
+	z-index: 0;
+}
+
+.App::before {
+	content: "";
+	position: fixed;
+	inset: 0;
+	pointer-events: none;
+	background-image: linear-gradient(
+		rgba(255, 255, 255, 0.08) 1px,
+		transparent 1px
+	),
+		linear-gradient(90deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+	background-size: 22px 22px;
+	opacity: 0.2;
+	z-index: 0;
+}
+
+.application {
+	position: relative;
+	z-index: 1;
+	min-height: 100vh;
+	animation: fade-in 500ms ease-out;
+}
+
+@media screen and (max-width: 700px) {
+	body {
+		background:
+			radial-gradient(circle at 16% 8%, rgba(148, 210, 189, 0.28), transparent 26%),
+			radial-gradient(circle at 84% 16%, rgba(202, 103, 2, 0.14), transparent 30%),
+			linear-gradient(160deg, #f7f3e8 0%, #f1e9d5 52%, #f8f4ea 100%);
+	}
+
+	.App::before {
+		background-size: 18px 18px;
+		opacity: 0.16;
+	}
+
+	.App::after {
+		inset: 0.35rem;
+		border-radius: 18px;
+	}
+}
+
+@keyframes fade-in {
+	from {
+		opacity: 0;
+		transform: translateY(8px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	html:focus-within {
+		scroll-behavior: auto;
+	}
+
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}

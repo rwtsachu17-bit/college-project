@@ -1,0 +1,53 @@
+.home-paper-container {
+	position: relative;
+	height: 100%;
+	padding: 0.95rem;
+	border-radius: 18px !important;
+	border: 1px solid rgba(220, 206, 176, 0.72);
+	background:
+		linear-gradient(
+			160deg,
+			rgba(255, 255, 255, 0.74) 0%,
+			rgba(255, 249, 235, 0.85) 100%
+		) !important;
+	box-shadow: var(--shadow-panel) !important;
+	overflow: hidden;
+	transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+.home-card-link {
+	display: block;
+	height: 100%;
+}
+
+.home-card-link:hover .home-paper-container,
+.home-card-link:focus .home-paper-container {
+	transform: translateY(-6px);
+	box-shadow: var(--shadow-soft) !important;
+}
+
+.growth-pill {
+	position: absolute;
+	top: 0.85rem;
+	right: 0.85rem;
+	padding: 0.18rem 0.48rem;
+	border-radius: 999px;
+	background: rgba(10, 147, 150, 0.13);
+	color: #0f6670;
+	font-size: 0.78rem;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+}
+
+.chart-container {
+	height: 160px;
+	padding-top: 0.35rem;
+}
+
+.sort-card-title {
+	font-family: "Sora", sans-serif !important;
+	font-weight: 700 !important;
+	font-size: 1.03rem !important;
+	padding-top: 0.2rem;
+	color: #2f2417;
+}

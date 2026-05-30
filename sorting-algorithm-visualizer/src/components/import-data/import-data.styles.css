@@ -1,0 +1,34 @@
+.import-data-container {
+	padding-top: 0.2rem;
+}
+
+.import-help-text {
+	color: var(--ink-soft);
+}
+
+.import-data-container .MuiOutlinedInput-root {
+	background: #fffdf8;
+}
+
+.centered-btn {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 10px 0 4px;
+}
+
+.validate-btn {
+	background: var(--accent) !important;
+	color: #efffff !important;
+	font-weight: 700 !important;
+}
+
+.validate-btn:hover {
+	background: #087f82 !important;
+}
+
+.import-error {
+	margin-top: 0.35rem !important;
+	font-weight: 600 !important;
+	color: #a83232;
+}

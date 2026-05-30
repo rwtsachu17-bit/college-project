@@ -1,0 +1,13 @@
+.insertion-page-wrap {
+	padding-top: 0.5rem;
+}
+
+.insertion-page-note {
+	margin-top: 0.4rem;
+	padding: 0.5rem 0.7rem;
+	border-radius: 12px;
+	background: rgba(238, 155, 0, 0.12);
+	border: 1px solid rgba(238, 155, 0, 0.2);
+	color: #6b4b14;
+	font-weight: 600;
+}

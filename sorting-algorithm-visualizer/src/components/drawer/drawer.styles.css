@@ -1,0 +1,118 @@
+.side-drawer {
+	height: 100vh;
+	z-index: 99;
+	background:
+		linear-gradient(180deg, rgba(252, 249, 241, 0.98), rgba(247, 239, 223, 0.98));
+	border-right: 1px solid var(--line);
+	padding-top: 0.55rem;
+}
+
+.drawer-paper {
+	background: transparent !important;
+	box-shadow: 8px 0 22px rgba(52, 44, 30, 0.08) !important;
+}
+
+.side-drawer .MuiList-root {
+	padding: 0.3rem 0.5rem;
+}
+
+.drawer-link {
+	display: block;
+	margin: 0.25rem 0;
+	border-radius: 11px;
+	color: #3a3024;
+	transition: background-color 200ms ease, transform 200ms ease;
+}
+
+.drawer-link:hover {
+	background: rgba(10, 147, 150, 0.12);
+	transform: translateX(3px);
+}
+
+.drawer-link .MuiListItem-root {
+	padding: 0.7rem 0.85rem;
+}
+
+.drawer-item-row {
+	display: flex;
+	align-items: center;
+	gap: 0.35rem;
+	width: 100%;
+}
+
+.drawer-item-icon {
+	padding: 4px !important;
+	margin-right: 0.15rem !important;
+	color: var(--brand) !important;
+}
+
+.drawer-item-label {
+	font-size: 1.08rem !important;
+	font-weight: 600 !important;
+	color: #31271b;
+	display: block;
+	width: 100%;
+}
+
+.drawer-home-link {
+	background: linear-gradient(135deg, rgba(10, 147, 150, 0.3), rgba(148, 210, 189, 0.42));
+	border: 1px solid rgba(10, 147, 150, 0.34);
+	box-shadow:
+		inset 0 1px 0 rgba(255, 255, 255, 0.7),
+		0 10px 18px rgba(10, 147, 150, 0.12);
+	margin-bottom: 0.6rem;
+}
+
+.drawer-home-label {
+	font-weight: 700 !important;
+	font-size: 1.22rem !important;
+	letter-spacing: 0.05em;
+	color: #123b44;
+}
+
+.drawer-home-link:hover {
+	background: linear-gradient(135deg, rgba(10, 147, 150, 0.38), rgba(148, 210, 189, 0.48));
+	box-shadow:
+		inset 0 1px 0 rgba(255, 255, 255, 0.72),
+		0 14px 24px rgba(10, 147, 150, 0.16);
+}
+
+.drawer-home-link .drawer-item-icon {
+	background: rgba(255, 255, 255, 0.5);
+	border-radius: 999px;
+	padding: 6px !important;
+	color: #0b6670 !important;
+}
+
+.drawer-home-link .MuiListItem-root {
+	padding-top: 0.9rem;
+	padding-bottom: 0.9rem;
+}
+
+.drawer-item-label .MuiIconButton-root {
+	padding: 4px;
+	color: var(--brand);
+}
+
+.side-drawer {
+	border-radius: 0 18px 18px 0;
+	overflow: hidden;
+}
+
+.header-ul {
+	width: 100%;
+
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-end;
+
+	list-style-type: none;
+}
+
+.header-item {
+	display: block;
+	text-decoration: none;
+	color: rgb(46, 46, 46);
+
+	padding: 1rem 1rem;
+}

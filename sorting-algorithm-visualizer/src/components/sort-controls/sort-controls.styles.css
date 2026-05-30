@@ -1,0 +1,57 @@
+.sort-control-play {
+	margin-top: 0.8rem;
+	padding: 0.75rem 0.6rem;
+	border-radius: 14px;
+	border: 1px solid rgba(148, 120, 74, 0.2);
+	background: rgba(255, 255, 255, 0.58);
+}
+
+.index-slider-container {
+	padding: 0 0.5rem;
+}
+
+.control-buttons-select {
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+	gap: 0.9rem;
+	margin-top: 0.65rem;
+	flex-wrap: wrap;
+}
+
+.speed-form-control {
+	min-width: 120px;
+}
+
+.speed-form-control .MuiFormHelperText-root {
+	text-align: center;
+	color: var(--ink-soft);
+}
+
+.speed-form-control .MuiSelect-select {
+	padding: 8px 30px 8px 10px;
+}
+
+@media screen and (max-width: 600px) {
+	.sort-control-play {
+		padding: 0.55rem 0.45rem;
+	}
+
+	.index-slider-container {
+		padding: 0 0.2rem;
+	}
+
+	.control-buttons-select {
+		justify-content: space-between;
+		gap: 0.5rem;
+	}
+
+	.speed-form-control {
+		min-width: 90px;
+	}
+
+	.speed-form-control .MuiFormControl-root {
+		width: 100%;
+	}
+}
